@@ -1,0 +1,23 @@
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  outputs_dir: outputs
+
+split:
+  type: zero_shot_gene
+  random_seed: 11
+  valid_size: 0.10
+  test_size: 0.20
+
+model:
+  hidden_dim: 128
+
+training:
+  tab_epochs: 50
+  residual_epochs: 30
+  ridge_max_train: 300000
+
+reranker:
+  ridge_alphas: [0.01, 0.1, 1, 10, 100, 1000]
+  lambdas: [0, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.75, 1.0]
+  lambda_select_metric: ndcg@20
