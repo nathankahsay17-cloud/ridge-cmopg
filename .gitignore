@@ -1,69 +1,65 @@
+# macOS / editor
+.DS_Store
+.vscode/
+.idea/
+
 # Python
 __pycache__/
 *.py[cod]
+*.pyo
+*.pyd
 .pytest_cache/
-.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
 
 # Virtual environments
 .venv/
 venv/
 env/
 
-# OS/editor
-.DS_Store
-.vscode/
-.idea/
-
-# Secrets / local configs
+# Private/local config
 .env
 *.env
 config.real.yaml
-config.local.yaml
-config.private.yaml
 config.seed*.yaml
+configs/config.seed*.yaml
+configs/config.real.yaml
 
-# Data and large artifacts
+# Private archive
+_PRIVATE_NOT_FOR_GITHUB/
+_private/
+private/
+
+# Raw and processed data
 data/raw/
 data/processed/
-data/interim/
+external_validation/*/raw/
+external_validation/*/data/
+external_validation/*/outputs/
+
+# Large/generated model artifacts
 outputs/
-outputs_backup*/
-_PRIVATE_NOT_FOR_GITHUB/
+checkpoints/
+models/
 *.pt
 *.pth
 *.pkl
 *.pickle
+*.joblib
 *.npy
 *.npz
-*.h5
-*.hdf5
 
-# Full predictions
-*_predictions_*.csv
-*gated_fusion_predictions*.csv
-*ridge_predictions*.csv
-*reranker_predictions*.csv
+# Full prediction exports
+*predictions*.csv
+*full*.csv
 
 # Logs
 *.log
-*.out
-*.err
 logs/
 
-# LaTeX build files
-*.aux
-*.bbl
-*.blg
-*.fdb_latexmk
-*.fls
-*.synctex.gz
-*.toc
-*.nav
-*.snm
-*.vrb
-
-# Rendered PDF images
-rendered/
-pdftoppm/
-contact_sheet.png
-page-*.png
+# Temporary files
+tmp/
+temp/
+*.bak
+*.backup
+*.before_*

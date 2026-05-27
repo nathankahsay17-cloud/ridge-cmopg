@@ -1,9 +1,7 @@
 #!/usr/bin/env bash
 set -e
 
-python scripts/make_seed_configs.py
-
-SEEDS=$(cat configs/seeds.txt)
+SEEDS="11 22 33 44 55 66 77 88 99 101 111 123 202 303 404 505 606 707 808 909"
 
 for SEED in $SEEDS
 do
